@@ -8,13 +8,13 @@ export default function Contact() {
     const data = new FormData(e.currentTarget);
     const subject = "Project enquiry: " + data.get("type");
     const body = "Name: " + data.get("name") + "\nEmail: " + data.get("email") + "\nProject type: " + data.get("type") + "\n\n" + data.get("message");
-    window.location.href = "mailto:bennyjapp@gmail.com?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
+    window.location.href = "mailto:benjieengine@gmail.com?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
     setReady(true);
   }
   return <div className="page-shell contact-layout">
     <div className="page-intro"><div className="eyebrow"><span className="status-dot"/> Contact</div>
       <h1>Let’s build.</h1><p>Tell us what you want to create and who it’s for.</p>
-      <a className="email-link" href="mailto:bennyjapp@gmail.com"><Mail size={19}/> bennyjapp@gmail.com</a>
+      <a className="email-link" href="mailto:benjieengine@gmail.com"><Mail size={19}/> benjieengine@gmail.com</a>
     </div>
     <form className="contact-form" onSubmit={prepareEmail}>
       <label>Your name<input name="name" required maxLength={100} autoComplete="name" placeholder="Full name"/></label>

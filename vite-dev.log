@@ -3,9 +3,15 @@
 > vite --host 127.0.0.1
 
 
-  VITE v8.4.6  ready in 974 ms
+  VITE v8.4.6  ready in 906 ms
 
   ➜  Local:   http://127.0.0.1:5173/
   ➜  press h + enter to show help
-9:29:16 AM [vite] (client) hmr update /src/index.css
-9:29:16 AM [vite] (client) hmr update /src/index.css
+9:57:21 AM [vite] (client) hmr update /src/index.css
+9:57:21 AM [vite] (client) hmr update /src/pages/Home.tsx, /src/index.css
+10:10:52 AM [vite] (client) hmr update /src/index.css
+10:10:52 AM [vite] (client) hmr update /src/index.css
+10:10:52 AM [vite] (client) hmr update /src/index.css, /src/components/Film.tsx
+10:11:23 AM [vite] (client) [optimizer] bundling dependencies...
+10:11:28 AM [vite] (client) dependency optimized: ogl
+10:15:38 AM [vite] (client) hmr update /src/pages/Contact.tsx, /src/index.css

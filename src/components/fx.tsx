@@ -44,16 +44,16 @@ export function Cursor() {
   const reduce = useReducedMotion();
   const x = useMotionValue(-100), y = useMotionValue(-100);
   const sx = useSpring(x, { stiffness: 350, damping: 28 }), sy = useSpring(y, { stiffness: 350, damping: 28 });
-  const [hover, setHover] = useState(false), [riv, setRiv] = useState(false);
+  const [hover, setHover] = useState(false), [riv, setRiv] = useState(false), [label, setLabel] = useState("");
   useEffect(() => {
     fetch("/rive/cursor.riv", { method: "HEAD" }).then(r => setRiv(r.ok && !r.headers.get("content-type")?.includes("html"))).catch(() => {});
-    const move = (e: globalThis.PointerEvent) => { x.set(e.clientX); y.set(e.clientY); setHover(!!(e.target as Element).closest?.("a,button")); };
+    const move = (e: globalThis.PointerEvent) => { x.set(e.clientX); y.set(e.clientY); setHover(!!(e.target as Element).closest?.("a,button")); setLabel((e.target as Element).closest?.("[data-cursor]")?.getAttribute("data-cursor") ?? ""); };
     window.addEventListener("pointermove", move);
     return () => window.removeEventListener("pointermove", move);
   }, [x, y]);
   if (reduce || !matchMedia("(pointer: fine)").matches) return null;
   return <motion.div aria-hidden style={{ x: sx, y: sy }} className="pointer-events-none fixed left-0 top-0 z-50">
     <div className="-translate-x-1/2 -translate-y-1/2">{riv ? <RiveDot hovering={hover} /> :
-      <motion.div animate={{ scale: hover ? 2.2 : 1, rotate: hover ? 90 : 0 }} className="h-7 w-7 rounded-full border-2 border-dashed border-hot mix-blend-difference" />}</div>
+      <motion.div animate={{ scale: label ? 2.4 : hover ? 1.8 : 1 }} className="grid h-8 w-8 place-items-center rounded-full border-2 border-hot bg-hot/20 text-[6px] font-bold uppercase text-white">{label}</motion.div>}</div>
   </motion.div>;
 }
