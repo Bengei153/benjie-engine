@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 330" role="img" aria-label="AI Brief editorial cover illustration">
+<defs>
+  <linearGradient id="paper" x2=".8" y2="1"><stop stop-color="#fff3d5"/><stop offset="1" stop-color="#d8c3a0"/></linearGradient>
+  <linearGradient id="cover" x2="1" y2="1"><stop stop-color="#ff9350"/><stop offset="1" stop-color="#ee4c16"/></linearGradient>
+  <filter id="shadow" x="-40%" y="-40%" width="180%" height="190%"><feGaussianBlur stdDeviation="10"/></filter>
+</defs>
+<g transform="translate(260 164) rotate(-9)">
+ <rect x="-103" y="-119" width="218" height="256" rx="3" fill="#1b120d" opacity=".6" filter="url(#shadow)" transform="translate(10 10)"/>
+ <rect x="-101" y="-119" width="214" height="254" rx="2" fill="#a9906e" transform="rotate(5)"/>
+ <rect x="-105" y="-124" width="214" height="254" rx="2" fill="url(#paper)" transform="rotate(2)"/>
+ <rect x="-109" y="-129" width="214" height="254" rx="2" fill="url(#cover)"/>
+ <g fill="#201a13" font-family="Arial,Helvetica,sans-serif">
+  <text x="-94" y="-106" font-size="9" font-weight="700" letter-spacing="2">BENJIE ENGINE</text>
+  <path d="M-94 -96H90" stroke="#251b13" stroke-width="1"/>
+  <text x="-96" y="-35" font-size="65" font-weight="900" letter-spacing="-5">AI</text>
+  <text x="-96" y="9" font-size="43" font-weight="900" letter-spacing="-3">BRIEF</text>
+  <text x="-94" y="108" font-size="8" font-weight="700" letter-spacing="1.5">FIELD NOTES / 001</text>
+ </g>
+ <g transform="translate(19 54)" fill="none" stroke="#fbe8c7" stroke-width="1.5">
+  <ellipse rx="56" ry="20" transform="rotate(-25)"/><ellipse rx="56" ry="20" transform="rotate(25)"/>
+  <ellipse rx="56" ry="20" transform="rotate(70)"/><ellipse rx="56" ry="20" transform="rotate(110)"/>
+  <circle r="7" fill="#fbe8c7"/>
+ </g>
+</g>
+</svg>

@@ -1,0 +1,11 @@
+
+> dev
+> vite --host 127.0.0.1
+
+
+  VITE v8.4.6  ready in 974 ms
+
+  ➜  Local:   http://127.0.0.1:5173/
+  ➜  press h + enter to show help
+9:29:16 AM [vite] (client) hmr update /src/index.css
+9:29:16 AM [vite] (client) hmr update /src/index.css
